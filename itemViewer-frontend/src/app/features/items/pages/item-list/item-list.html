@@ -1,0 +1,47 @@
+<div class="page">
+
+  <div class="header">
+    <h1>Product Catalog</h1>
+    <p>Browse products fetched from  database</p>
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product-card" *ngFor="let item of items">
+
+      <div class="card-header">
+
+        <div class="product-icon">
+          {{ item.name.charAt(0) }}
+        </div>
+
+        <span class="category-badge">
+          {{ item.category }}
+        </span>
+
+      </div>
+
+      <div class="card-body">
+
+        <h2>{{ item.name }}</h2>
+
+
+
+      </div>
+
+      <div class="card-footer">
+
+        <div>
+          <span class="price-label">Price</span>
+          <h3>${{ item.price }}</h3>
+        </div>
+
+        <button>View</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
